@@ -1,0 +1,212 @@
+Pergunta 1:
+
+Qual é a capital de Moçambique? A. Maputo
+B. Beira
+C. Nampula
+D. Tete
+
+Pergunta 2:
+
+Qual é a língua oficial de Moçambique? A. Inglês
+B. Francês
+C. Português
+D. Espanhol
+
+Pergunta 3:
+
+Qual é a principal moeda usada em Moçambique? A. Metical
+B. Rand
+C. Dólar
+D. Euro
+
+Pergunta 4:
+
+Qual é o nome do famoso parque nacional em Moçambique, conhecido pela sua biodiversidade? A. Parque Nacional Kruger
+B. Parque Nacional da Gorongosa
+C. Parque Nacional do Serengeti
+D. Parque Nacional de Yellowstone
+
+Pergunta 5:
+
+Qual é o principal rio que atravessa Moçambique?
+A. Rio Nilo
+B. Rio Limpopo
+C. Rio Zambeze
+D. Rio Congo
+
+Pergunta 6:
+
+Qual é o prato tradicional de Moçambique feito com amendoim, folhas de mandioca e leite de coco? A. Feijoada
+B. Matapa
+C. Piri-piri
+D. Cachupa
+
+Pergunta 7:
+
+Quem foi o primeiro presidente de Moçambique após a independência em 1975?
+A. Joaquim Chissano
+B. Samora Machel
+C. Armando Guebuza
+D. Filipe Nyusi
+
+Pergunta 8:
+
+Qual é o principal grupo étnico de Moçambique? 
+A. Zulu
+B. Makonde
+C. Xhosa
+D. Shona
+
+Pergunta 9:
+
+Qual é o nome da ilha moçambicana conhecida por suas belas praias e história colonial? 
+A. Ilha de Páscoa
+B. Ilha de Moçambique
+C. Ilha de Zanzibar
+D. Ilha de Santiago
+
+Pergunta 10:
+
+Qual é o festival cultural anual que celebra a música e a dança tradicional em Moçambique? 
+A. Festival de Cannes
+B. Festival de Maratona
+C. Festival Marrabenta
+D. Festival de Garanhuns
+
+Pergunta 11:
+
+Qual é a famosa dança tradicional de Moçambique, particularmente conhecida na região sul do país? 
+A. Samba
+B. Marrabenta
+C. Tango
+D. Kizomba
+
+Pergunta 12:
+
+Qual é o principal esporte praticado em Moçambique? 
+A. Rugby
+B. Basquete
+C. Futebol
+D. Críquete
+
+Pergunta 13:
+
+Qual é a cidade portuária mais importante de Moçambique, localizada na província de Sofala? 
+A. Nacala
+B. Inhambane
+C. Beira
+D. Pemba
+
+Pergunta 14:
+
+Qual é a principal religião praticada em Moçambique? 
+A. Budismo
+B. Cristianismo
+C. Islamismo
+D. Hinduísmo
+
+Pergunta 15:
+
+Qual é o nome do famoso autor moçambicano, conhecido por livros como "Terra Sonâmbula"? 
+A. Mia Couto
+B. José Saramago
+C. Pepetela
+D. Paulina Chiziane
+
+Pergunta 16:
+
+Qual é a cerimônia tradicional que marca a transição dos jovens para a idade adulta em muitas comunidades moçambicanas? 
+A. Bar Mitzvah
+B. Kwanzaa
+C. Lobolo
+D. Circuncisão
+
+Pergunta 17:
+
+Qual é a popular bebida tradicional moçambicana feita a partir de milho ou sorgo fermentado? 
+A. Cerveja
+B. Vinho
+C. Cachaça
+D. Maheu
+
+Pergunta 18:
+
+Qual é o arquipélago conhecido por suas ilhas paradisíacas e turismo de luxo em Moçambique? 
+A. Arquipélago de Zanzibar
+B. Arquipélago de Bazaruto
+C. Arquipélago de Cabo Verde
+D. Arquipélago de Maldivas
+
+Pergunta 19:
+
+Qual é a conhecida música moçambicana de protesto, lançada durante a luta pela independência? 
+A. Grândola, Vila Morena
+B. A Luta Continua
+C. Imagine
+D. Nkosi Sikelel' iAfrika
+
+Pergunta 20:
+
+Qual é a província mais populosa de Moçambique? 
+A. Zambézia
+B. Maputo
+C. Gaza
+D. Nampula
+Pergunta 21:
+
+Qual é o nome da moeda anterior ao Metical, usada em Moçambique antes de 1980? 
+A. Escudo Moçambicano
+B. Real Moçambicano
+C. Libra Moçambicana
+D. Peseta Moçambicana
+
+Pergunta 22:
+
+Qual é o nome da famosa reserva de caça em Moçambique, conhecida por sua rica vida selvagem? 
+A. Reserva de Niassa
+B. Reserva de Selous
+C. Reserva de Moremi
+D. Reserva de Hluhluwe
+
+Pergunta 23:
+
+Qual evento histórico aconteceu em Moçambique em 25 de junho de 1975? 
+A. Descobrimento de Moçambique
+B. Independência de Moçambique
+C. Revolução Moçambicana
+D. Fundação de Maputo
+
+Pergunta 24:
+
+Qual é a língua bantu amplamente falada na região norte de Moçambique? 
+A. Swahili
+B. Tsonga
+C. Makua
+D. Zulu
+
+Pergunta 25:
+
+Qual é o nome da cantora moçambicana que ganhou notoriedade internacional com seu álbum "Timbila Ta Venancio"? 
+A. Mingas
+B. Mariza
+C. Cesária Évora
+D. Maria de Lurdes Mutola
+
+Pergunta 26:
+
+Qual é a maior ilha do arquipélago de Bazaruto? 
+A. Ilha de Benguerra
+B. Ilha de Magaruque
+C. Ilha de Santa Carolina
+D. Ilha de
+
+
+{
+	numb: 7,
+      question: "",
+      answer: "",
+      options: 
+        [
+          
+        ]
+}
